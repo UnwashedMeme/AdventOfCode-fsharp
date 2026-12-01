@@ -7,14 +7,8 @@ open Aoc.Common
 let sortedNumbers input =
     let numbers = input |> Input.parseInts
     let initialMap = Map.empty
-    let increment = function
-        | None -> Some 1
-        | Some v -> Some (v + 1)
-    let indexer (m: Map<int,int>) i =
-        Map.change i increment m
     numbers
-        |> Seq.fold indexer initialMap
-        |> Map.toSeq
+        |> Seq.countBy id
         |> Seq.sortByDescending (fun (a,b)-> b)
         |> Seq.map (fun (a,b)->a)
 
