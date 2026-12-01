@@ -1,3 +1,6 @@
+.env
+.envrc
+
 # Created by https://www.toptal.com/developers/gitignore/api/visualstudiocode,dotnetcore,fsharp
 # Edit at https://www.toptal.com/developers/gitignore?templates=visualstudiocode,dotnetcore,fsharp
 
@@ -45,3 +48,4 @@ bin
 
 # End of https://www.toptal.com/developers/gitignore/api/visualstudiocode,dotnetcore,fsharp
 packages/
+data/

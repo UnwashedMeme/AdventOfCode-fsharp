@@ -22,5 +22,5 @@
   <ItemGroup>
     <ProjectReference Include="..\AdventOfCode2025\AdventOfCode2025.fsproj" />
   </ItemGroup>
-  <Import Project="..\.paket\Paket.Restore.targets" />
+  <Import Project="..\..\.paket\Paket.Restore.targets" />
 </Project>
