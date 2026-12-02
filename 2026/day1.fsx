@@ -1,5 +1,4 @@
 #load "../Aoc.Common/load.fsx"
-//#r "../Aoc.Common/bin/Release/net10.0/Aoc.Common.dll"
 open System
 open System.IO
 open Aoc.Common
