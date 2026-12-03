@@ -7,7 +7,7 @@ open Aoc.Common
 
 let rainbowRoad = [| 'r'; 'o'; 'y'; 'g'; 'b'; 'v' |]
 let alwaysStartAt = Seq.head rainbowRoad
-let input = Seq.exactlyOne (Input.inputFor 2026 2)
+let input = Seq.exactlyOne (AocInput.inputLines 2026 2)
 
 
 let distance x y =
@@ -44,10 +44,10 @@ let part2 input =
     let walk (d, x) y =
         match rd x y with
         | 0 ->
-            printfn "no stops at %A" y
+            //printfn "no stops at %A" y
             (d, x) // no stops at this color
         | add ->
-            printfn "from %A to %A: %A + %A" x y d add
+            //printfn "from %A to %A: %A + %A" x y d add
             d + add, y
 
     remaining |> Seq.fold walk initalState

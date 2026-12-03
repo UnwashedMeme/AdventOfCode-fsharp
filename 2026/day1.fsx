@@ -23,6 +23,6 @@ let part2 input =
         |> Seq.fold (fun x y -> x * y) 1
 
 
-let input = (Input.inputFor 2026 1)
+let input = (AocInput.inputLines 2026 1)
 part1 input
 part2 input

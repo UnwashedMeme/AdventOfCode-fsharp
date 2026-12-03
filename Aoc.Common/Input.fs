@@ -8,7 +8,7 @@ open HtmlAgilityPack
 
 
 
-module Input =
+module AocInput =
     let token =
         let envvar = Environment.GetEnvironmentVariable("AOC_SESSION") |> Option.ofObj
 
@@ -79,7 +79,17 @@ module Input =
             Path.GetDirectoryName filename |> Directory.CreateDirectory |> ignore
             downloadInput year day filename |> ignore
 
-        File.ReadLines filename
+        File.ReadAllText filename
+
+    let splitNonEmpty (i:string) =
+        i.Split("\n", System.StringSplitOptions.RemoveEmptyEntries)
+            |> Seq.map (fun s -> s.Trim())
+
+
+    let inputLines (year: int) (day: int) =
+        inputFor year day |> splitNonEmpty
+
+
 
     /// remove empty lines from the given sequence
     let filterForNonEmpty lines =
