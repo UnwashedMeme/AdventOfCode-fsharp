@@ -15,13 +15,13 @@ module AocMap =
         let cols = lines[0].Length
         Array2D.init cols rows (fun x y -> lines[y][x])
 
-    let print (m: char array2d) =
+    let print (m: 'T array2d) =
         let cols = Array2D.length1 m
         let rows = Array2D.length2 m
         printfn ""
 
         for y in 0 .. rows - 1 do
             for x in 0 .. cols - 1 do
-                printf "%c" m[x, y]
+                printf "%5s" (string m[x, y])
             printfn ""
         m
