@@ -1,10 +1,10 @@
-#load "../Aoc.Common/load.fsx"
+#load "./Aoc.Common/load.fsx"
 open System
 open System.IO
 open Aoc.Common
 
 let sortedNumbers input =
-    let numbers = input |> Input.parseInts
+    let numbers = input |> AocInput.parseInts
     let initialMap = Map.empty
     numbers
         |> Seq.countBy id

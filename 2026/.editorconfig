@@ -1,0 +1,4 @@
+root = true
+
+[*.fsx]
+fsharp_blank_lines_around_nested_multiline_expressions = false

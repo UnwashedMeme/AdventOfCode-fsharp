@@ -6,5 +6,17 @@
     "files.trimTrailingWhitespace": true,
     "files.trimFinalNewlines": true,
     "files.insertFinalNewline": true,
-    "FSharp.workspacePath": "Aoc.Common/Aoc.Common.fsproj"
+    "FSharp.excludeProjectDirectories": [
+        "2025",
+        "**/bin",
+        "**/obj"
+    ],
+    "FSharp.workspacePath": "2026/2026.slnx",
+    "search.exclude": {
+        "2025/**": true
+    },
+    "files.watcherExclude": {
+        "**/2025/**": true
+    },
+    "sagefs.projectPath": "2026/2026.slnx",
 }

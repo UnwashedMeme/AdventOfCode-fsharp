@@ -1,4 +1,4 @@
-#load "../Aoc.Common/load.fsx"
+#load "./Aoc.Common/load.fsx"
 
 open System
 open Aoc.Common
